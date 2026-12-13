@@ -48,7 +48,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="4008" height="3012" alt="New Doc 12-13-2026 11 18_19" src="https://github.com/user-attachments/assets/511a46bc-bda8-4b9e-8214-d90f95246387" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -114,11 +115,11 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 <img width="1248" height="412" alt="Screenshot 2026-12-07 001008" src="https://github.com/user-attachments/assets/aa97de63-2b35-4429-9a72-debf79ba43b8" />
 
-grap
+<img width="3872" height="3176" alt="New Doc 12-13-2026 11 18_20" src="https://github.com/user-attachments/assets/53aba442-c68c-4e81-be22-e4508c570497" />
 
 <img width="1261" height="385" alt="Screenshot 2026-12-07 001107" src="https://github.com/user-attachments/assets/b60a1db8-6bde-4e61-a3ea-e300acf733cc" />
 
-graph
+<img width="3856" height="3084" alt="New Doc 12-13-2026 11 18_21" src="https://github.com/user-attachments/assets/280680c7-9e11-47c6-ae76-1cf3f20ef301" />
 
 **Figure 4:** LVDT characteristics
 
