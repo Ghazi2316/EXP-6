@@ -1,8 +1,9 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| Name: Mir Mohammed Ghazi Abbas | | Reg. No.: 26010996 | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| Date: 12/12/206 | | Batch / Section: 19EE305 | |
+
 
 ---
 
